@@ -1,0 +1,23 @@
+# for embeding model
+langchain-google-genai
+
+# for llm
+langchain-groq
+langchain
+
+# for load documents
+langchain-community
+
+# for chunking
+langchain-text-splitters
+
+# read pdfs
+pypdf
+
+dotenv
+
+# for context builder
+langgraph
+
+# for ui 
+streamlit
